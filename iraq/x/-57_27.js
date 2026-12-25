@@ -1,0 +1,1 @@
+C3D_EXTRA("-57_27",{"nm":[["Border Road 0 to Iraq"],["مخفر محفور مجنة"],["Makhfar Shurtat al Majnah"],["Ar Rutbah South Airport"],["شعيب غويده"]],"b":{"0":{"n":"60a8qUeAuz260ql1pBgAuz260pl1qBeAuz260ql1pBgAuz260pl1qBeAuz260ql1pBgAuz2","p":"E2wo8gW10E4ao3ci20E2Zo3bi20E4ao3ci20"},"22":{"p":"o16sdX1Ydn20"},"51":{"p":"Q8-Zr2qme10"}}});

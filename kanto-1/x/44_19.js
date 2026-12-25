@@ -1,0 +1,1 @@
+C3D_EXTRA("44_19",{"nm":[["1st and 2nd kamikaze special attack corps war dead memorial "],["ARFF"],["US Marine Corps Memorial"],["北飛行場跡"],["戦没者慰霊碑"],["硫黄島神社"],["Iwo Jima War Dead Memorial Monument"],["Minamikanon"],["平和祈念墓地公園"],["Iwo Jima Airport"]],"b":{"21":{"p":"Q0odSmdf20"},"22":{"p":"E2qxVuci20Q4_p3zz20Q6gy2Wf42Q6oLY92Q8mIW10k1AZNlM0m1Cfj3Zz30m1EAgD0m1Gmn1uq30o1Ics1_L4"}}});

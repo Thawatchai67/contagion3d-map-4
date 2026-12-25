@@ -1,0 +1,1 @@
+C3D_EXTRA("-4_6",{"nm":[["Vegetable Market"],["Fish market"],["Govt. Middle school"],["Primary health centre"],["Panoramic view point"],["Natural bridge #2"],["Scubalov Dive Center"],["Sitapur Beach sunrise point"],["Touriste Police"]],"b":{"6":{"p":"20ev2Wjn2022s3b2044gZ2xs10A6zX2Yz10Q8ps1ik10QAk7dY20QCqReZ10QEYs3vy10"},"7":{"p":"EGap1qs_20"}}});

@@ -1,0 +1,1 @@
+C3D_EXTRA("-24_3",{"nm":[["Eastern Beach Road"],["Jawahar Navodaya Vidyalaya"],["Govt. Nursery"],["Government Hospital"],["port (old building)"],["Village Dweep Panchayath"],["Fire Station Minicoy"],["Children's Park"],["Golden Jubilee Park"]],"b":{"2":{"d":"68sa2gtQ093EJNg1PVt1","n":"60wk6g-Ri4WX3","p":"42mi5ahR244c7o8086t1N086WIgI0C8tHxD0CAQf20ECl8Z60m1Edu2ha10m1G-w2-c10"}}});
