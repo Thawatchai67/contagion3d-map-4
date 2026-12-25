@@ -4,4 +4,4 @@
 
 © OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright (Geofabrik extracts)
 
-afghanistan, chubu-1, chugoku, guangdong, hebei, hokkaido, iraq, israel-and-palestine, jiangsu, kanto-1, kyrgyzstan, north-eastern-zone, north-korea, pakistan, shaanxi, shanghai, sichuan, southern-zone-1, syria, taiwan, uzbekistan, yunnan, zhejiang
+afghanistan, chubu-1, chugoku, hebei, hokkaido, iraq, israel-and-palestine, java-3, jiangsu, kanto-1, kyrgyzstan, north-eastern-zone, north-korea, pakistan, shaanxi, shanghai, sichuan, southern-zone-1, syria, taiwan, uzbekistan, yunnan, zhejiang
